@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Basotho Cultural Heritage</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <header>
+        <!--Responsive Navbar-->
+        <nav class="navbar">
+            <div class="nav-brand">Basotho Heritage</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="nav-menu">
+                <li><a href="clothing.html">clothing</a></li>
+                <li><a href="Arts & Crafts.html">arts & Crafts</a></li>
+                <li><a href="Music & Dance .html">music & dance</a></li>
+                <li><a href="Contact & Feedback.html">contact & feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Celebrate the Diversity and Richness of Basotho Heritage and Culture</h1>
+        <section class="image-carousel">
+            <div class="image">
+                <img src="images/motlotlehi.jpg" alt="image (40)">
+            
+            </div>
+        </section>
+
+
+    </main>
+    <footer>
+        <p>&copy;<b>2025 Basotho Cultural Heritage.All rights reserved<b></p>
+    </footer>
+    <script>
+        //*Responsive nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('nav-menu');
+        navToggle.addEventListener('click',() =>{
+            navMenu.classList.toggle('nav-menu_visible');
+        });
+    </script>
+</body>
+</html>

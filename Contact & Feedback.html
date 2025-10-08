@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact & feeedback</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+    
+<body>
+    <header>
+        <!--Responsive Navbar-->
+        <nav class="navbar">
+            <div class="nav-brand">Contact & Feedback</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+            <ul class="nav-menu">
+                <li><a href="Home.html">home</a></li>
+                <li><a href="clothing.html">clothing</a></li>
+                <li><a href="Arts & Crafts.html">arts & Crafts</a></li>
+                <li><a href="Music & Dance .html">music & dance</a></li>s
+            </ul>
+        </nav>
+        <main>
+            <h1>Contact & Feedback</h1>
+            <form class="contact-form">
+                <label for=" full names">Full names:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email required">
+                <label for="topic">Topic of interest</label>
+                <select id="topic" b class="form-control" required>
+                    <option value=" ">select topic</option>
+                    <option value="clothing">clothing</option>
+                    <option value="music & dance">music & dance</option>
+                    <option value="arts &n crafts">arts & crafts</option>
+                    <option value="general">general</option>
+                </select>
+                <input type="text" id="topic" name="topic">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit" class="btn">Send</button>
+
+            </form>
+        </main>
+    </header>
+    
+</body>
+<footer>
+        <p>&copy; <b>2025 Basotho Cultural Heritage.All rights reserved</b></p>
+    </footer>
+    <script>
+        //*Responsive nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('nav-menu');
+        navToggle.addEventListener('click',() =>{
+            navMenu.classList.toggle('nav-menu_visible');
+        });
+    </script>
+</html>
